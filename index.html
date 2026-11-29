@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GameStop | Intercambia. Juega más.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top"></div>
+
+  <header>
+    <a class="logo" href="#inicio">Game<span>Stop</span></a>
+    <input id="buscador" type="search" aria-label="Buscar juegos" placeholder="Buscar juegos, consolas y más…">
+    <nav class="header-links">
+      <a href="#cuenta" id="enlace-cuenta">◉ Mi cuenta</a>
+    </nav>
+  </header>
+
+  <nav class="categorias">
+    <a href="#inicio">INICIO</a>
+    <a href="#registro">PUBLICAR MI VIDEOJUEGO</a>
+    <a href="#catalogo" id="ir-catalogo">EXPLORAR CATÁLOGO</a>
+    <a href="#intercambios">INTERCAMBIOS</a>
+    <a href="#seguimiento">VER SEGUIMIENTO</a>
+    <a href="#venta">VENDER A GAMESTOP</a>
+  </nav>
+
+
+
+  <main>
+    <section id="inicio">
+      <div class="hero">
+        <div>
+          <span class="etiqueta">NUEVO MODELO TO-BE</span>
+          <h1>INTERCAMBIA.<br>JUEGA MÁS.</h1>
+          <p>Publica tu videojuego físico, GameStop lo verifica y podrás intercambiarlo o solicitar una oferta de compra.</p>
+        </div>
+        <div class="portadas">
+          <img src="assets/spiderman.png" alt="Spider-Man 2">
+          <img src="assets/mario.png" alt="Mario Kart 8 Deluxe">
+          <img src="assets/haloinfinite.png" alt="Halo Infinite">
+        </div>
+      </div>
+
+      <h2 class="destacado">Juegos destacados</h2>
+
+      <div id="destacados" class="tarjetas"></div>
+    </section>
+
+    <section id="cuenta" hidden>
+      <h1>Mi cuenta</h1>
+      <div id="acceso-cuenta" class="columnas">
+        <form id="crear-cuenta" class="panel">
+          <h2>Crear cuenta</h2>
+          <label for="nombre-cuenta">Nombre</label><input id="nombre-cuenta" required autocomplete="given-name">
+          <label for="apellido-cuenta">Apellido</label><input id="apellido-cuenta" required autocomplete="family-name">
+          <label for="correo-cuenta">Correo electrónico</label><input id="correo-cuenta" type="email" required autocomplete="email">
+          <label for="clave-cuenta">Contraseña de prueba (mínimo 8 caracteres)</label><input id="clave-cuenta" type="password" required minlength="8" autocomplete="new-password">
+          <button type="submit">Crear cuenta</button>
+          <p id="mensaje-crear" role="status"></p>
+        </form>
+        <form id="entrar-cuenta" class="panel">
+          <h2>Iniciar sesión</h2>
+          <label for="correo-entrada">Correo electrónico</label><input id="correo-entrada" type="email" required autocomplete="username">
+          <label for="clave-entrada">Contraseña</label><input id="clave-entrada" type="password" required autocomplete="current-password">
+          <button type="submit">Iniciar sesión</button><p id="mensaje-entrar" role="status"></p>
+        </form>
+      </div>
+      <div id="perfil-cuenta" class="panel cuenta-perfil" hidden>
+        <h2 id="saludo-cuenta"></h2><p id="email-perfil"></p>
+        <p id="total-perfil"></p>
+        <div class="acciones"><a class="boton" href="#registro">Publicar videojuego</a><a class="boton oscuro" href="#seguimiento">Mis operaciones</a><button type="button" id="salir-cuenta" class="oscuro">Cerrar sesión</button></div>
+      </div>
+    </section>
+    <section id="registro" hidden>
+      <h1>Publicar videojuego</h1>
+      <div class="columnas">
+        <form id="formulario" class="panel" novalidate>
+          <label for="titulo">Título</label>
+          <input id="titulo" required placeholder="Marvel's Spider-Man 2" aria-describedby="error-titulo">
+          <small id="error-titulo"></small>
+
+          <label for="plataforma">Plataforma</label>
+          <select id="plataforma" required aria-describedby="error-plataforma">
+            <option value="">Selecciona una plataforma</option>
+            <option>PlayStation 5</option>
+            <option>Nintendo Switch</option>
+            <option>Xbox</option>
+          </select>
+          <small id="error-plataforma"></small>
+
+          <label for="estado">Estado</label>
+          <select id="estado" required aria-describedby="error-estado">
+            <option value="">Selecciona el estado</option>
+            <option>Muy bueno</option>
+            <option>Bueno</option>
+            <option>Regular</option>
+          </select>
+          <small id="error-estado"></small>
+
+          <label for="contenido">Contenido</label>
+          <input id="contenido" required placeholder="Disco y caja original" aria-describedby="error-contenido">
+          <small id="error-contenido"></small>
+
+          <button type="submit">Registrar videojuego</button>
+          <p id="mensaje" role="status"></p>
+        </form>
+
+        <aside class="panel">
+          <h2>¿Cómo funciona?</h2>
+          <p>1. Registra tu videojuego físico.</p>
+          <p>2. GameStop verifica su estado.</p>
+          <p>3. Intercambia tu juego o solicita una oferta de compra.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="catalogo" hidden>
+      <h1>Catálogo de videojuegos</h1>
+      <div class="panel">
+        <label for="condicion">Tipo de videojuego</label>
+        <select id="condicion"><option value="">Todos</option><option>Primera mano</option><option>Segunda mano</option></select>
+        <br><br>
+        <label for="filtro">Plataforma</label>
+        <select id="filtro">
+          <option value="">Todas</option>
+          <option>PlayStation 5</option>
+          <option>Nintendo Switch</option>
+          <option>Xbox</option>
+        </select>
+        <p id="descripcion-catalogo" class="subtitulo-panel">Compra videojuegos de primera y segunda mano.</p>
+      </div>
+      <div id="juegos" class="tarjetas"></div>
+    </section>
+
+    <section id="intercambios" hidden>
+      <h1>Intercambiar videojuegos</h1>
+      <div class="panel">
+        <label for="filtro-intercambio">Plataforma</label>
+        <select id="filtro-intercambio"><option value="">Todas</option><option>PlayStation 5</option><option>Nintendo Switch</option><option>Xbox</option></select>
+        <p class="subtitulo-panel">Selecciona un videojuego para preparar una propuesta de intercambio.</p>
+      </div>
+      <div id="juegos-intercambio" class="tarjetas"></div>
+    </section>
+
+    <section id="detalle" hidden>
+      <h1>Detalle de juego</h1>
+      <div id="detalle-juego" class="panel"></div>
+    </section>
+
+    <section id="seguimiento" hidden>
+      <h1>Seguimiento de operaciones</h1>
+      <div class="panel">
+        <label for="buscar">Buscar operación</label>
+        <input id="buscar" type="search" placeholder="Título o plataforma">
+        <p id="contador" role="status"></p>
+        <div id="lista"></div>
+      </div>
+    </section>
+
+    <section id="operacion" hidden>
+      <h1 id="paso"></h1>
+      <div class="columnas">
+        <article class="panel">
+          <p id="situacion" class="etiqueta"></p>
+          <h2 id="resultado"></h2>
+          <p id="explicacion"></p>
+          <div id="controles" class="acciones"></div>
+        </article>
+        <aside class="panel">
+          <h2>Resumen</h2>
+          <p id="resumen"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="venta" hidden>
+      <h1>Vender a GameStop</h1>
+      <div class="panel">
+        <p>Si tu videojuego fue verificado, puedes solicitar una valoración y recibir una oferta de compra.</p>
+        <a class="boton" href="#seguimiento">Ver mis videojuegos</a>
+      </div>
+    </section>
+
+    <p id="aviso" role="status"></p>
+  </main>
+
+
+
+  <script src="app.js"></script>
+  <script src="registro.js"></script>
+  <script src="intercambio.js"></script>
+  <script src="venta.js"></script>
+  <script src="persistencia.js"></script>
+  <script src="cuenta.js"></script>
+</body>
+</html>
