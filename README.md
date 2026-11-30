@@ -22,7 +22,7 @@ La aplicación está desplegada y disponible directamente desde el navegador, si
   <a href="https://github.com/sharkusser/GameStopLatest">
     <img src="https://img.shields.io/badge/REPOSITORIO-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio de GitHub">
   </a>
-  <a href="https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOsW/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1">
+  <a href="https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOs/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1">
     <img src="https://img.shields.io/badge/PROTOTIPO-FIGMA-9747FF?style=for-the-badge&logo=figma&logoColor=white" alt="Prototipo de Figma">
   </a>
 </p>
@@ -35,21 +35,39 @@ Las siguientes capturas muestran la interfaz de GameStop y su funcionamiento en 
 
 ### 2.1. Página de inicio
 
+<table align="center" width="100%">
+<tr>
+<td>
 <p align="center">
-  <img src="docs/img/inicio-publico.png" alt="Página de inicio de GameStop" width="100%">
+<img src="docs/img/inicio-publico.png" alt="Página de inicio de GameStop" width="100%">
 </p>
+</td>
+</tr>
+</table>
 
 ### 2.2. Ejecución del servidor local
 
+<table align="center" width="100%">
+<tr>
+<td>
 <p align="center">
-  <img src="docs/img/servidor-local.png" alt="Ejecución del servidor local de GameStop" width="100%">
+<img src="docs/img/servidor-local.png" alt="Ejecución del servidor local de GameStop" width="100%">
 </p>
+</td>
+</tr>
+</table>
 
 ### 2.3. Catálogo de videojuegos
 
+<table align="center" width="100%">
+<tr>
+<td>
 <p align="center">
-  <img src="docs/img/catalogo-local.png" alt="Catálogo de videojuegos de GameStop" width="100%">
+<img src="docs/img/catalogo-local.png" alt="Catálogo de videojuegos de GameStop" width="100%">
 </p>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -67,9 +85,7 @@ El archivo de entrada de la aplicación es `index.html`.
 
 ### 3.2. Descargar el proyecto
 
-Acceda al repositorio oficial de GameStop:
-
-<p>
+<p align="center">
   <a href="https://github.com/sharkusser/GameStopLatest">
     <img src="https://img.shields.io/badge/DESCARGAR_PROYECTO-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Descargar proyecto desde GitHub">
   </a>
@@ -111,9 +127,9 @@ Cuando aparezca el mensaje `Serving HTTP on 127.0.0.1 port 8000`, el servidor es
 
 ### 3.5. Abrir la aplicación en el navegador
 
-Ingrese a la siguiente dirección:
+Acceda a la siguiente dirección:
 
-<p>
+<p align="center">
   <a href="http://127.0.0.1:8000/index.html">
     <img src="https://img.shields.io/badge/ABRIR_APLICACION-127.0.0.1:8000-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir aplicación local">
   </a>
@@ -137,9 +153,9 @@ py -3 -m http.server 8080 --bind 127.0.0.1
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Acceda a:
+Acceda a la siguiente dirección:
 
-[http://127.0.0.1:8080/index.html](http://127.0.0.1:8080/index.html)
+`http://127.0.0.1:8080/index.html`
 
 Para detener el servidor, pulse `Ctrl + C` en la terminal.
 
@@ -263,7 +279,7 @@ El proyecto está organizado en archivos y carpetas independientes que distribuy
 
 El diseño de referencia de GameStop se encuentra disponible en el siguiente prototipo:
 
-<p>
+<p align="center">
   <a href="https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOs/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1">
     <img src="https://img.shields.io/badge/VER_PROTOTIPO-FIGMA-9747FF?style=for-the-badge&logo=figma&logoColor=white" alt="Ver prototipo de Figma">
   </a>
@@ -273,57 +289,8 @@ El prototipo presenta la propuesta visual de la plataforma y sirve como referenc
 
 ---
 
-## 7. Información general
-
-<table width="100%">
-<thead>
-<tr>
-<th width="30%">Elemento</th>
-<th width="70%">Información</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Nombre del proyecto</td>
-<td>GameStop</td>
-</tr>
-<tr>
-<td>Repositorio</td>
-<td><a href="https://github.com/sharkusser/GameStopLatest">GameStopLatest</a></td>
-</tr>
-<tr>
-<td>Rama principal</td>
-<td><code>main</code></td>
-</tr>
-<tr>
-<td>Aplicación desplegada</td>
-<td><a href="https://sharkusser.github.io/GameStopLatest/">GitHub Pages</a></td>
-</tr>
-<tr>
-<td>Tecnologías</td>
-<td>HTML5, CSS3 y JavaScript (Vanilla JS).</td>
-</tr>
-<tr>
-<td>Arquitectura</td>
-<td>Single Page Application (SPA).</td>
-</tr>
-<tr>
-<td>Persistencia</td>
-<td>LocalStorage.</td>
-</tr>
-<tr>
-<td>Institución</td>
-<td>Universidad Peruana Cayetano Heredia.</td>
-</tr>
-<tr>
-<td>Curso</td>
-<td>Sistemas de Información.</td>
-</tr>
-</tbody>
-</table>
-
----
-
 <p align="center">
-  <a href="https://sharkusser.github.io/GameStopLatest/">
-    <img src="https://img.shields.io/badge/GAMESTOP-PLATAFORMA_WEB-256
+  <strong>GameStop</strong><br>
+  Proyecto académico del curso de Sistemas de Información<br>
+  Universidad Peruana Cayetano Heredia
+</p>
