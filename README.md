@@ -7,8 +7,8 @@ Aplicación web tipo **Single Page Application (SPA)** desarrollada en **HTML5, 
 ## Identificador de Entrega (Rúbrica de Evaluación)
 
 * **Rama oficial:** `main`
-* **Enlace desplegado (GitHub Pages):** `[PEGAR AQUÍ URL DE GITHUB PAGES]`
-* **Prototipo en Figma:** `[https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOsW/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1]`
+* **Enlace desplegado (GitHub Pages):** `https://sharkusser.github.io/GameStopLatest/`
+* **Prototipo en Figma:** `https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOsW/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1`
 
 ---
 
