@@ -4,7 +4,7 @@ Aplicación web tipo **Single Page Application (SPA)** desarrollada en **HTML5, 
 
 ---
 
-## Identificador de Entrega (Rúbrica de Evaluación)
+## Identificador de Entrega
 
 * **Rama oficial:** `main`
 * **Enlace desplegado (GitHub Pages):** `https://sharkusser.github.io/GameStopLatest/`
