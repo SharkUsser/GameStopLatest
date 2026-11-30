@@ -1,4 +1,4 @@
-# GameStop | Plataforma Web de Intercambio, Venta y Compra
+# GameStop - Plataforma Web de Intercambio, Venta y Compra
 
 Aplicación web desarrollada como una **Single Page Application (SPA)** utilizando HTML5, CSS3 y JavaScript puro (Vanilla JS), para el curso de **Sistemas de Información** de la Universidad Peruana Cayetano Heredia.
 
@@ -8,48 +8,88 @@ Los usuarios pueden publicar videojuegos, solicitar su verificación técnica ce
 
 ---
 
-## Acceso a la aplicación
+## 1. Acceso a la aplicación
 
-**[Abrir GameStop en GitHub Pages](https://sharkusser.github.io/GameStopLatest/)**
+<p align="center">
+  <a href="https://sharkusser.github.io/GameStopLatest/">
+    <img src="https://img.shields.io/badge/ABRIR_GAMESTOP-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir GameStop en GitHub Pages">
+  </a>
+</p>
 
 La aplicación está desplegada y disponible directamente desde el navegador, sin necesidad de instalar dependencias ni configurar un servidor local.
 
+<p align="center">
+  <a href="https://github.com/sharkusser/GameStopLatest">
+    <img src="https://img.shields.io/badge/REPOSITORIO-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio de GitHub">
+  </a>
+  <a href="https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOsW/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1">
+    <img src="https://img.shields.io/badge/PROTOTIPO-FIGMA-9747FF?style=for-the-badge&logo=figma&logoColor=white" alt="Prototipo de Figma">
+  </a>
+</p>
+
 ---
 
-## Ejecución local
+## 2. Vista previa de la aplicación
 
-Para ejecutar el proyecto localmente se requiere:
+Las siguientes capturas muestran la interfaz de GameStop y su funcionamiento en el navegador.
+
+### 2.1. Página de inicio
+
+<p align="center">
+  <img src="docs/img/inicio-publico.png" alt="Página de inicio de GameStop" width="100%">
+</p>
+
+### 2.2. Ejecución del servidor local
+
+<p align="center">
+  <img src="docs/img/servidor-local.png" alt="Ejecución del servidor local de GameStop" width="100%">
+</p>
+
+### 2.3. Catálogo de videojuegos
+
+<p align="center">
+  <img src="docs/img/catalogo-local.png" alt="Catálogo de videojuegos de GameStop" width="100%">
+</p>
+
+---
+
+## 3. Ejecución local
+
+### 3.1. Requisitos
+
+Para ejecutar el proyecto localmente se necesita:
 
 - Python 3.
 - Un navegador web actualizado.
-- Los archivos del proyecto.
+- Los archivos completos del proyecto.
 
 El archivo de entrada de la aplicación es `index.html`.
 
-### 1. Descargar el proyecto
+### 3.2. Descargar el proyecto
 
-Descargue el repositorio desde GitHub:
+Acceda al repositorio oficial de GameStop:
 
-**[Repositorio oficial de GameStop](https://github.com/sharkusser/GameStopLatest)**
+<p>
+  <a href="https://github.com/sharkusser/GameStopLatest">
+    <img src="https://img.shields.io/badge/DESCARGAR_PROYECTO-GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Descargar proyecto desde GitHub">
+  </a>
+</p>
 
-Seleccione **Code → Download ZIP** y extraiga el contenido en su equipo.
+Seleccione **Code** y después **Download ZIP**.
 
-### 2. Abrir la terminal en la carpeta del proyecto
+Descomprima el archivo descargado en su equipo. En Windows, puede utilizar la opción **Extraer todo** del menú contextual del archivo ZIP.
+
+### 3.3. Abrir la terminal en la carpeta del proyecto
 
 Acceda a la carpeta extraída `GameStopLatest-main`.
 
-Compruebe que contiene los siguientes elementos:
+Abra una terminal directamente en esa ubicación.
 
-- `index.html`
-- `styles.css`
-- `app.js`
-- `assets/`
+En Windows, puede escribir `powershell` en la barra de direcciones del Explorador de archivos y pulsar Enter.
 
-En Windows, puede escribir `powershell` en la barra de direcciones del Explorador de archivos y pulsar Enter para abrir una terminal en esa ubicación.
+En Linux o macOS, abra una terminal en la carpeta del proyecto.
 
-En Linux o macOS, abra una terminal directamente en la carpeta del proyecto.
-
-### 3. Iniciar el servidor local
+### 3.4. Iniciar el servidor local
 
 Ejecute el comando correspondiente a su sistema operativo.
 
@@ -59,7 +99,7 @@ Ejecute el comando correspondiente a su sistema operativo.
 py -3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-**Linux / macOS:**
+**Linux o macOS:**
 
 ```bash
 python3 -m http.server 8000 --bind 127.0.0.1
@@ -67,43 +107,55 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Mantenga la terminal abierta mientras utiliza la aplicación.
 
-### 4. Acceder a GameStop
+Cuando aparezca el mensaje `Serving HTTP on 127.0.0.1 port 8000`, el servidor estará disponible.
 
-Cuando aparezca el mensaje `Serving HTTP on 127.0.0.1 port 8000`, abra la siguiente dirección en su navegador:
+### 3.5. Abrir la aplicación en el navegador
 
-**http://127.0.0.1:8000/index.html**
+Ingrese a la siguiente dirección:
 
-La página de inicio permite acceder a las diferentes funcionalidades de la plataforma. Seleccione **Explorar catálogo** para consultar los videojuegos disponibles.
+<p>
+  <a href="http://127.0.0.1:8000/index.html">
+    <img src="https://img.shields.io/badge/ABRIR_APLICACION-127.0.0.1:8000-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir aplicación local">
+  </a>
+</p>
 
-**Si el puerto 8000 está ocupado:**
+Se mostrará la página de inicio de GameStop. Seleccione **Explorar catálogo** para consultar los videojuegos disponibles y acceder a las funcionalidades de la plataforma.
 
-Puede utilizar el puerto alternativo 8080:
+### 3.6. Puerto alternativo
+
+Si el puerto 8000 está ocupado, puede utilizar el puerto 8080.
+
+**Windows:**
+
+```powershell
+py -3 -m http.server 8080 --bind 127.0.0.1
+```
+
+**Linux o macOS:**
 
 ```bash
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-En Windows, puede utilizar igualmente el comando anterior sustituyendo `python3` por `py -3`.
-
 Acceda a:
 
-http://127.0.0.1:8080/index.html
+[http://127.0.0.1:8080/index.html](http://127.0.0.1:8080/index.html)
 
-Para detener el servidor local, pulse `Ctrl + C` en la terminal.
+Para detener el servidor, pulse `Ctrl + C` en la terminal.
 
 ---
 
-## Equipo de desarrollo y división modular
+## 4. Equipo de desarrollo y división modular
 
-El proyecto se desarrolló mediante una distribución modular de responsabilidades. Cada integrante trabajó en una rama independiente de GitHub para implementar funcionalidades específicas.
+El desarrollo se organizó mediante una distribución modular de responsabilidades. Cada integrante trabajó en una rama independiente de GitHub para implementar funcionalidades específicas de la plataforma.
 
 <table width="100%">
 <thead>
 <tr>
-<th width="17%">Integrante</th>
+<th width="15%">Integrante</th>
 <th width="23%">Rama en GitHub</th>
 <th width="22%">Archivos asignados</th>
-<th width="38%">Módulo y responsabilidad</th>
+<th width="40%">Módulo y responsabilidad</th>
 </tr>
 </thead>
 <tbody>
@@ -111,7 +163,7 @@ El proyecto se desarrolló mediante una distribución modular de responsabilidad
 <td><strong>Doménica Pérez</strong></td>
 <td><code>feature/domenica-core-ui</code></td>
 <td><code>index.html</code>, <code>styles.css</code>, <code>app.js</code>, <code>assets/</code></td>
-<td>Estructura semántica de la SPA, diseño responsivo, enrutador por hash, catálogo inicial y vista <code>#inicio</code>.</td>
+<td>Estructura semántica SPA, diseño responsivo, enrutador por hash, catálogo inicial y vista <code>#inicio</code>.</td>
 </tr>
 <tr>
 <td><strong>Carlos Pellanne</strong></td>
@@ -142,9 +194,9 @@ El proyecto se desarrolló mediante una distribución modular de responsabilidad
 
 ---
 
-## Estructura del proyecto
+## 5. Estructura del proyecto
 
-La aplicación está organizada en módulos JavaScript independientes, con una estructura central que integra las vistas, la navegación y la persistencia de datos.
+El proyecto está organizado en archivos y carpetas independientes que distribuyen las responsabilidades de interfaz, navegación, gestión de usuarios, intercambios, ventas y persistencia de información.
 
 <table width="100%">
 <thead>
@@ -154,6 +206,22 @@ La aplicación está organizada en módulos JavaScript independientes, con una e
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><code>assets/</code></td>
+<td>Recursos gráficos y portadas de videojuegos utilizados por la aplicación.</td>
+</tr>
+<tr>
+<td><code>docs/img/</code></td>
+<td>Capturas de pantalla utilizadas en la documentación del proyecto.</td>
+</tr>
+<tr>
+<td><code>LICENSE</code></td>
+<td>Archivo que contiene los términos de licencia del proyecto.</td>
+</tr>
+<tr>
+<td><code>README.md</code></td>
+<td>Documentación principal del proyecto, descripción de los módulos e instrucciones de ejecución.</td>
+</tr>
 <tr>
 <td><code>index.html</code></td>
 <td>Estructura principal de la aplicación, navegación y definición de las vistas mediante elementos <code>&lt;section&gt;</code>.</td>
@@ -168,7 +236,7 @@ La aplicación está organizada en módulos JavaScript independientes, con una e
 </tr>
 <tr>
 <td><code>registro.js</code></td>
-<td>Validación de publicaciones, seguimiento de solicitudes y proceso de verificación física.</td>
+<td>Formulario de publicación, validaciones, seguimiento de solicitudes y verificación física.</td>
 </tr>
 <tr>
 <td><code>intercambio.js</code></td>
@@ -179,36 +247,83 @@ La aplicación está organizada en módulos JavaScript independientes, con una e
 <td>Proceso de venta alternativa en soles (S/) y gestión del ciclo de compras.</td>
 </tr>
 <tr>
-<td><code>persistencia.js</code></td>
-<td>Validación del esquema de datos y almacenamiento persistente mediante <code>localStorage</code>, organizado por usuario.</td>
-</tr>
-<tr>
 <td><code>cuenta.js</code></td>
 <td>Creación de cuentas, autenticación mediante SHA-256 con sal y protección de rutas.</td>
 </tr>
 <tr>
-<td><code>README.md</code></td>
-<td>Documentación del proyecto, descripción de sus módulos e instrucciones de ejecución.</td>
-</tr>
-<tr>
-<td><code>assets/</code></td>
-<td>Recursos gráficos, imágenes y portadas de videojuegos en formato PNG.</td>
+<td><code>persistencia.js</code></td>
+<td>Validación del esquema de datos y almacenamiento persistente mediante <code>localStorage</code>, organizado por usuario.</td>
 </tr>
 </tbody>
 </table>
 
 ---
 
-## Información complementaria
+## 6. Diseño de la aplicación
 
-| Elemento | Referencia |
-|---|---|
-| Repositorio oficial | [GameStopLatest en GitHub](https://github.com/sharkusser/GameStopLatest) |
-| Rama principal | `main` |
-| Prototipo de diseño | [Diseño en Figma](https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOsW/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1) |
-| Aplicación desplegada | [GameStop en GitHub Pages](https://sharkusser.github.io/GameStopLatest/) |
+El diseño de referencia de GameStop se encuentra disponible en el siguiente prototipo:
+
+<p>
+  <a href="https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOs/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1">
+    <img src="https://img.shields.io/badge/VER_PROTOTIPO-FIGMA-9747FF?style=for-the-badge&logo=figma&logoColor=white" alt="Ver prototipo de Figma">
+  </a>
+</p>
+
+El prototipo presenta la propuesta visual de la plataforma y sirve como referencia para la implementación de sus diferentes vistas y componentes.
 
 ---
 
-**GameStop — Sistemas de Información**  
-Universidad Peruana Cayetano Heredia.
+## 7. Información general
+
+<table width="100%">
+<thead>
+<tr>
+<th width="30%">Elemento</th>
+<th width="70%">Información</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nombre del proyecto</td>
+<td>GameStop</td>
+</tr>
+<tr>
+<td>Repositorio</td>
+<td><a href="https://github.com/sharkusser/GameStopLatest">GameStopLatest</a></td>
+</tr>
+<tr>
+<td>Rama principal</td>
+<td><code>main</code></td>
+</tr>
+<tr>
+<td>Aplicación desplegada</td>
+<td><a href="https://sharkusser.github.io/GameStopLatest/">GitHub Pages</a></td>
+</tr>
+<tr>
+<td>Tecnologías</td>
+<td>HTML5, CSS3 y JavaScript (Vanilla JS).</td>
+</tr>
+<tr>
+<td>Arquitectura</td>
+<td>Single Page Application (SPA).</td>
+</tr>
+<tr>
+<td>Persistencia</td>
+<td>LocalStorage.</td>
+</tr>
+<tr>
+<td>Institución</td>
+<td>Universidad Peruana Cayetano Heredia.</td>
+</tr>
+<tr>
+<td>Curso</td>
+<td>Sistemas de Información.</td>
+</tr>
+</tbody>
+</table>
+
+---
+
+<p align="center">
+  <a href="https://sharkusser.github.io/GameStopLatest/">
+    <img src="https://img.shields.io/badge/GAMESTOP-PLATAFORMA_WEB-256
