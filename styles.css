@@ -1,64 +1,423 @@
-*{box-sizing:border-box}
-body{margin:0;font:16px Arial,sans-serif;color:#1e2228;background:#f4f5f6 url('assets/banner.png') center/cover fixed no-repeat}
-[hidden]{display:none!important}
-a{color:inherit;text-decoration:none}
-.top{height:31px;background:#17191b}
-header{display:flex;align-items:center;gap:25px;padding:18px 4%;background:white;flex-wrap:wrap}
-.logo{font-size:40px;font-weight:900;letter-spacing:-3px}
-.logo span{color:#d92331}
-header input{flex:1;min-width:200px;border-radius:25px}
-.header-links,.categorias{display:flex;gap:18px;flex-wrap:wrap;font-weight:bold}
-.header-links{font-size:14px}
-.categorias{background:#fafafa;padding:18px 4%;font-size:13px;border-bottom:1px solid #ececec}
-.categorias a,.header-links a{padding:4px 0}
-.banda{background:#d92331;color:white;text-align:center;padding:11px;font-weight:bold;font-size:13px}
-main{max-width:1440px;padding:45px 4%;margin:auto;min-height:70vh}
-.hero{display:flex;align-items:center;justify-content:space-between;gap:30px;background:#42464b;color:white;padding:32px 38px;border-radius:11px;min-height:325px}
-.hero h1{font-size:clamp(30px,4vw,48px);margin:22px 0 12px}
-.hero p{max-width:620px;line-height:1.5}
-.portadas{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
-.portadas img{width:clamp(95px,14vw,180px);height:250px;object-fit:contain}
-.etiqueta{display:inline-block;background:#d92331;color:white;border-radius:20px;font-size:12px;font-weight:bold;padding:8px 12px}
-.destacado{color:#17191b;background:#ffffffdf;padding:10px;border-radius:9px;margin-bottom:8px}
-.subtitulo-claro{color:#17191b;background:#ffffffd9;padding:10px 12px;border-radius:9px;margin:0 0 16px}
-.subtitulo-panel{margin-top:12px;color:#69707c}
-.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:18px 0 35px}
-.tarjeta{display:flex;gap:15px;align-items:center;background:white;padding:12px;border-radius:9px;min-height:120px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.tarjeta img{width:75px;height:95px;object-fit:contain;flex-shrink:0}
-.tarjeta h3{font-size:15px;margin:0 0 7px}
-.tarjeta p{font-size:13px;color:#69707c;margin:0 0 8px}
-.tarjeta .revisado,.tarjeta .tipo{display:inline-block;margin-right:8px}
-.revisado{color:#12834d;background:#e8f7ed;padding:5px 9px;border-radius:15px;font-size:11px;font-weight:bold}
-.tipo{color:#1763a5;background:#e7f0fb;padding:5px 9px;border-radius:15px;font-size:11px;font-weight:bold}
-.tarjeta .lado-derecho{margin-left:auto;display:flex;flex-direction:column;justify-content:center}
-.panel{background:white;border-radius:10px;padding:26px;margin-bottom:18px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.columnas{display:grid;grid-template-columns:2fr 1fr;gap:24px}
-label{display:block;font-weight:bold;font-size:14px;margin:0 0 10px}
-input,select{width:100%;height:50px;background:#f4f5f6;border:1px solid #ddd;border-radius:10px;padding:10px 14px;font:inherit}
-small{display:block;min-height:20px;color:#b00000;margin:4px 0 9px}
-[aria-invalid=true]{border-color:#b00000}
-button,.boton{display:inline-block;background:#d92331;color:white;border:0;border-radius:9px;padding:12px 18px;font:inherit;font-weight:bold;cursor:pointer}
-.acciones{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.modo-btn{background:#30343a}
-.modo-btn.activo{background:#d92331}
-.oscuro{background:#30343a}
-.fila{padding:18px 0;border-bottom:1px solid #ddd}
-.fila h3{margin:0}
-.fila p{color:#69707c}
-.detalle-img{width:170px;max-height:240px;object-fit:contain;display:block;margin-bottom:18px}
-#detalle-juego select,#detalle-juego button{max-width:420px}
-#detalle-juego button{margin-top:16px}
-#aviso:not(:empty){background:white;padding:12px;border-radius:7px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1763a5;outline-offset:3px}
-footer{text-align:center;background:#17191b;color:white;padding:20px}
-@media(max-width:750px){
-  .columnas{grid-template-columns:1fr}
-  .hero{flex-direction:column;align-items:start;padding:24px}
-  .portadas{justify-content:flex-start}
-  .portadas img{height:160px;width:115px}
-  main{padding:24px 4%}
-  header input{order:3;flex-basis:100%}
-  .categorias{gap:14px}
+/* =========================================
+   RESET Y ESTILOS GENERALES
+   ========================================= */
+* {
+  box-sizing: border-box;
 }
 
-#cuenta form{max-width:100%}#cuenta input{margin-bottom:16px}#cuenta h2{margin-top:0}.cuenta-perfil{max-width:850px}#cuenta [role=status]{color:#a11925}
+body {
+  margin: 0;
+  font: 16px Arial, sans-serif;
+  color: #1e2228;
+  background: #f4f5f6 url('assets/banner.png') center/cover fixed no-repeat;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #1763a5;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   BARRA SUPERIOR, HEADER Y NAVEGACIÓN
+   ========================================= */
+.top {
+  height: 31px;
+  background: #17191b;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 18px 4%;
+  background: white;
+}
+
+.logo {
+  font-size: 40px;
+  font-weight: 900;
+  letter-spacing: -3px;
+}
+
+.logo span {
+  color: #d92331;
+}
+
+header input {
+  flex: 1;
+  min-width: 200px;
+  border-radius: 25px;
+}
+
+.header-links,
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-weight: bold;
+}
+
+.header-links {
+  font-size: 14px;
+}
+
+.categorias {
+  padding: 18px 4%;
+  background: #fafafa;
+  border-bottom: 1px solid #ececec;
+  font-size: 13px;
+}
+
+.categorias a,
+.header-links a {
+  padding: 4px 0;
+}
+
+.banda {
+  padding: 11px;
+  background: #d92331;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* =========================================
+   CONTENEDOR PRINCIPAL Y HERO
+   ========================================= */
+main {
+  max-width: 1440px;
+  min-height: 70vh;
+  margin: auto;
+  padding: 45px 4%;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  min-height: 325px;
+  padding: 32px 38px;
+  background: #42464b;
+  color: white;
+  border-radius: 11px;
+}
+
+.hero h1 {
+  margin: 22px 0 12px;
+  font-size: clamp(30px, 4vw, 48px);
+}
+
+.hero p {
+  max-width: 620px;
+  line-height: 1.5;
+}
+
+.portadas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.portadas img {
+  width: clamp(95px, 14vw, 180px);
+  height: 250px;
+  object-fit: contain;
+}
+
+/* =========================================
+   ETIQUETAS, TÍTULOS Y TARJETAS
+   ========================================= */
+.etiqueta {
+  display: inline-block;
+  padding: 8px 12px;
+  background: #d92331;
+  color: white;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.destacado {
+  margin-bottom: 8px;
+  padding: 10px;
+  background: #ffffffdf;
+  color: #17191b;
+  border-radius: 9px;
+}
+
+.subtitulo-claro {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  background: #ffffffd9;
+  color: #17191b;
+  border-radius: 9px;
+}
+
+.subtitulo-panel {
+  margin-top: 12px;
+  color: #69707c;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin: 18px 0 35px;
+}
+
+.tarjeta {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-height: 120px;
+  padding: 12px;
+  background: white;
+  border-radius: 9px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.tarjeta img {
+  flex-shrink: 0;
+  width: 75px;
+  height: 95px;
+  object-fit: contain;
+}
+
+.tarjeta h3 {
+  margin: 0 0 7px;
+  font-size: 15px;
+}
+
+.tarjeta p {
+  margin: 0 0 8px;
+  color: #69707c;
+  font-size: 13px;
+}
+
+.tarjeta .revisado,
+.tarjeta .tipo {
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.revisado {
+  padding: 5px 9px;
+  background: #e8f7ed;
+  color: #12834d;
+  border-radius: 15px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.tipo {
+  padding: 5px 9px;
+  background: #e7f0fb;
+  color: #1763a5;
+  border-radius: 15px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.tarjeta .lado-derecho {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: auto;
+}
+
+/* =========================================
+   PANELES, FORMULARIOS Y BOTONES
+   ========================================= */
+.panel {
+  margin-bottom: 18px;
+  padding: 26px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.columnas {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+label {
+  display: block;
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 100%;
+  height: 50px;
+  padding: 10px 14px;
+  background: #f4f5f6;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font: inherit;
+}
+
+small {
+  display: block;
+  min-height: 20px;
+  margin: 4px 0 9px;
+  color: #b00000;
+}
+
+[aria-invalid="true"] {
+  border-color: #b00000;
+}
+
+button,
+.boton {
+  display: inline-block;
+  padding: 12px 18px;
+  background: #d92331;
+  color: white;
+  border: 0;
+  border-radius: 9px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.modo-btn {
+  background: #30343a;
+}
+
+.modo-btn.activo {
+  background: #d92331;
+}
+
+.oscuro {
+  background: #30343a;
+}
+
+/* =========================================
+   LISTADOS, DETALLE Y CUENTA
+   ========================================= */
+.fila {
+  padding: 18px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.fila h3 {
+  margin: 0;
+}
+
+.fila p {
+  color: #69707c;
+}
+
+.detalle-img {
+  display: block;
+  width: 170px;
+  max-height: 240px;
+  margin-bottom: 18px;
+  object-fit: contain;
+}
+
+#detalle-juego select,
+#detalle-juego button {
+  max-width: 420px;
+}
+
+#detalle-juego button {
+  margin-top: 16px;
+}
+
+#aviso:not(:empty) {
+  padding: 12px;
+  background: white;
+  border-radius: 7px;
+}
+
+#cuenta form {
+  max-width: 100%;
+}
+
+#cuenta input {
+  margin-bottom: 16px;
+}
+
+#cuenta h2 {
+  margin-top: 0;
+}
+
+.cuenta-perfil {
+  max-width: 850px;
+}
+
+#cuenta [role="status"] {
+  color: #a11925;
+}
+
+/* =========================================
+   FOOTER Y RESPONSIVE
+   ========================================= */
+footer {
+  padding: 20px;
+  background: #17191b;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 750px) {
+  main {
+    padding: 24px 4%;
+  }
+
+  header input {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .categorias {
+    gap: 14px;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: start;
+    padding: 24px;
+  }
+
+  .portadas {
+    justify-content: flex-start;
+  }
+
+  .portadas img {
+    width: 115px;
+    height: 160px;
+  }
+
+  .columnas {
+    grid-template-columns: 1fr;
+  }
+}
