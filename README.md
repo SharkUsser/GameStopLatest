@@ -16,11 +16,11 @@ Aplicación web tipo **Single Page Application (SPA)** desarrollada en **HTML5, 
 
 | Integrante | Rama en GitHub | Archivos asignados | Módulo y responsabilidad |
 | :--- | :--- | :--- | :--- |
-| **Doménica** | `feature/domenica-core-ui` | `index.html`, `styles.css`, `app.js`, `assets/` | Estructura semántica SPA, diseño responsivo, enrutador por hash, catálogo inicial y vista `#inicio`. |
-| **Carlos** | `feature/carlos-registro` | `registro.js` | Formulario de publicación con validaciones, buscador de seguimiento (`#seguimiento`) y verificación física (`#operacion`). |
-| **Luis** | `feature/luis-intercambio` | `intercambio.js` | Filtros de catálogo (`#catalogo`), vista `#detalle` y flujo completo de propuestas de intercambio (`#intercambios`). |
+| **Doménica Pérez** | `feature/domenica-core-ui` | `index.html`, `styles.css`, `app.js`, `assets/` | Estructura semántica SPA, diseño responsivo, enrutador por hash, catálogo inicial y vista `#inicio`. |
+| **Carlos Pellanne** | `feature/carlos-registro` | `registro.js` | Formulario de publicación con validaciones, buscador de seguimiento (`#seguimiento`) y verificación física (`#operacion`). |
+| **Luis Romero** | `feature/luis-intercambio` | `intercambio.js` | Filtros de catálogo (`#catalogo`), vista `#detalle` y flujo completo de propuestas de intercambio (`#intercambios`). |
 | **Erick Huancas** | `feature/erick-venta` | `venta.js` | Flujo de venta alternativa a GameStop (`#venta`), validación de tasación en soles (`S/`) y gestión de compras. |
-| **Johan** | `feature/johan-cuentas-datos` | `cuenta.js`, `persistencia.js`, `README.md` | Registro y login con hash SHA-256 (`#cuenta`), control de acceso, persistencia en `localStorage` y documentación. |
+| **Johan Chara** | `feature/johan-cuentas-datos` | `cuenta.js`, `persistencia.js`, `README.md` | Registro y login con hash SHA-256 (`#cuenta`), control de acceso, persistencia en `localStorage` y documentación. |
 
 ---
 
