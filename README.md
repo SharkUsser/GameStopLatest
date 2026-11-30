@@ -1,82 +1,214 @@
-# GameStop. Plataforma Web de Intercambio, Venta y Compra (Modelo TO-BE)
+# GameStop | Plataforma Web de Intercambio, Venta y Compra
 
-Aplicación web tipo **Single Page Application (SPA)** desarrollada en **HTML5, CSS3 y JavaScript puro (Vanilla JS)** para el curso de **Sistemas de Información** (Universidad Peruana Cayetano Heredia). El sistema digitaliza el proceso propuesto (**TO-BE**) de GameStop, permitiendo a los usuarios publicar videojuegos físicos, pasar por una verificación técnica certificada, intercambiar títulos verificados entre jugadores, solicitar ofertas de compra en soles (`S/`) o adquirir juegos de primera y segunda mano.
+Aplicación web desarrollada como una **Single Page Application (SPA)** utilizando HTML5, CSS3 y JavaScript puro (Vanilla JS), para el curso de **Sistemas de Información** de la Universidad Peruana Cayetano Heredia.
 
-## Acceso en GitHub Pages
+El proyecto implementa el modelo propuesto (TO-BE) de GameStop, digitalizando los procesos de publicación, verificación técnica, intercambio y compraventa de videojuegos físicos.
 
-[Abra GameStop en el navegador](https://sharkusser.github.io/GameStopLatest/). La aplicación se abre directamente en la página de inicio.
+Los usuarios pueden publicar videojuegos, solicitar su verificación técnica certificada, intercambiar títulos verificados con otros jugadores, recibir ofertas de compra en soles (S/) y adquirir videojuegos nuevos o de segunda mano.
+
+---
+
+## Acceso a la aplicación
+
+**[Abrir GameStop en GitHub Pages](https://sharkusser.github.io/GameStopLatest/)**
+
+La aplicación está desplegada y disponible directamente desde el navegador, sin necesidad de instalar dependencias ni configurar un servidor local.
+
+---
 
 ## Ejecución local
 
-Se requiere Python 3 y un navegador. El archivo de entrada es `index.html`.
+Para ejecutar el proyecto localmente se requiere:
 
-### 1. Descargar y descomprimir el proyecto
+- Python 3.
+- Un navegador web actualizado.
+- Los archivos del proyecto.
 
-Si ya tiene el archivo ZIP, descomprímalo. También puede descargarlo desde el botón **Code** del [repositorio de GameStop](https://github.com/sharkusser/GameStopLatest) seleccionando **Download ZIP**. En Windows, haga clic derecho sobre el ZIP y seleccione **Extraer todo**.
+El archivo de entrada de la aplicación es `index.html`.
+
+### 1. Descargar el proyecto
+
+Descargue el repositorio desde GitHub:
+
+**[Repositorio oficial de GameStop](https://github.com/sharkusser/GameStopLatest)**
+
+Seleccione **Code → Download ZIP** y extraiga el contenido en su equipo.
 
 ### 2. Abrir la terminal en la carpeta del proyecto
 
-Abra la carpeta extraída `GameStopLatest-main`. Compruebe que en esa ventana aparecen `index.html`, `styles.css` y la carpeta `assets`. En Windows, escriba `powershell` en la barra de direcciones del Explorador de archivos y pulse **Enter**. En Linux o macOS, abra una terminal en esa misma carpeta.
+Acceda a la carpeta extraída `GameStopLatest-main`.
 
-### 3. Iniciar el servidor en el puerto 8000
+Compruebe que contiene los siguientes elementos:
 
-Ejecute el comando correspondiente a su sistema. Mantenga la terminal abierta mientras usa la aplicación.
+- `index.html`
+- `styles.css`
+- `app.js`
+- `assets/`
 
-**Windows**
+En Windows, puede escribir `powershell` en la barra de direcciones del Explorador de archivos y pulsar Enter para abrir una terminal en esa ubicación.
+
+En Linux o macOS, abra una terminal directamente en la carpeta del proyecto.
+
+### 3. Iniciar el servidor local
+
+Ejecute el comando correspondiente a su sistema operativo.
+
+**Windows (PowerShell):**
 
 ```powershell
 py -3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-**Linux o macOS**
+**Linux / macOS:**
 
 ```bash
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-### 4. Abrir la aplicación en el navegador
+Mantenga la terminal abierta mientras utiliza la aplicación.
 
-Cuando la terminal muestre `Serving HTTP on 127.0.0.1 port 8000`, abra [http://127.0.0.1:8000/index.html](http://127.0.0.1:8000/index.html). Esta dirección solicita el archivo `index.html` al servidor de su equipo en el puerto `8000`. En la página de inicio, seleccione **Explorar catálogo** para ver los videojuegos.
+### 4. Acceder a GameStop
 
-Si el puerto `8000` está ocupado, cambie `8000` por `8080` en el comando del paso 3. Después, abra [http://127.0.0.1:8080/index.html](http://127.0.0.1:8080/index.html).
+Cuando aparezca el mensaje `Serving HTTP on 127.0.0.1 port 8000`, abra la siguiente dirección en su navegador:
 
-Para detener el servidor, pulse **Ctrl + C** en la terminal.
+**http://127.0.0.1:8000/index.html**
 
-## Capturas de referencia
+La página de inicio permite acceder a las diferentes funcionalidades de la plataforma. Seleccione **Explorar catálogo** para consultar los videojuegos disponibles.
 
-Guarde las capturas en `docs/img/`, dentro del repositorio.
+**Si el puerto 8000 está ocupado:**
 
-| Archivo | Contenido de la captura | Ubicación en el README |
-| --- | --- | --- |
-| `docs/img/inicio-publico.png` | Página de inicio con la dirección pública visible en el navegador. | Debajo del enlace de acceso en GitHub Pages. |
-| `docs/img/servidor-local.png` | Terminal con el comando ejecutado y el puerto 8000 visible. | Al final del paso 3. |
-| `docs/img/catalogo-local.png` | Catálogo con las portadas y la dirección local visible en el navegador. | Después del primer párrafo del paso 4. |
+Puede utilizar el puerto alternativo 8080:
 
-## Datos de entrega
+```bash
+python3 -m http.server 8080 --bind 127.0.0.1
+```
 
-La rama oficial es `main`. El diseño de referencia está disponible en el [prototipo de Figma](https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOsW/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1).
+En Windows, puede utilizar igualmente el comando anterior sustituyendo `python3` por `py -3`.
 
-## Equipo de Desarrollo y División Modular
+Acceda a:
 
-| Integrante | Rama en GitHub | Archivos asignados | Módulo y responsabilidad |
-| :--- | :--- | :--- | :--- |
-| **Doménica Pérez** | `feature/domenica-core-ui` | `index.html`, `styles.css`, `app.js`, `assets/` | Estructura semántica SPA, diseño responsivo, enrutador por hash, catálogo inicial y vista `#inicio`. |
-| **Carlos Pellanne** | `feature/carlos-registro` | `registro.js` | Formulario de publicación con validaciones, buscador de seguimiento (`#seguimiento`) y verificación física (`#operacion`). |
-| **Luis Romero** | `feature/luis-intercambio` | `intercambio.js` | Filtros de catálogo (`#catalogo`), vista `#detalle` y flujo completo de propuestas de intercambio (`#intercambios`). |
-| **Erick Huancas** | `feature/erick-venta` | `venta.js` | Flujo de venta alternativa a GameStop (`#venta`), validación de tasación en soles (`S/`) y gestión de compras. |
-| **Johan Chara** | `feature/johan-cuentas-datos` | `cuenta.js`, `persistencia.js`, `README.md` | Registro y login con hash SHA-256 (`#cuenta`), control de acceso, persistencia en `localStorage` y documentación. |
+http://127.0.0.1:8080/index.html
+
+Para detener el servidor local, pulse `Ctrl + C` en la terminal.
+
+---
+
+## Equipo de desarrollo y división modular
+
+El proyecto se desarrolló mediante una distribución modular de responsabilidades. Cada integrante trabajó en una rama independiente de GitHub para implementar funcionalidades específicas.
+
+<table width="100%">
+<thead>
+<tr>
+<th width="17%">Integrante</th>
+<th width="23%">Rama en GitHub</th>
+<th width="22%">Archivos asignados</th>
+<th width="38%">Módulo y responsabilidad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Doménica Pérez</strong></td>
+<td><code>feature/domenica-core-ui</code></td>
+<td><code>index.html</code>, <code>styles.css</code>, <code>app.js</code>, <code>assets/</code></td>
+<td>Estructura semántica de la SPA, diseño responsivo, enrutador por hash, catálogo inicial y vista <code>#inicio</code>.</td>
+</tr>
+<tr>
+<td><strong>Carlos Pellanne</strong></td>
+<td><code>feature/carlos-registro</code></td>
+<td><code>registro.js</code></td>
+<td>Formulario de publicación con validaciones, buscador de seguimiento (<code>#seguimiento</code>) y verificación física (<code>#operacion</code>).</td>
+</tr>
+<tr>
+<td><strong>Luis Romero</strong></td>
+<td><code>feature/luis-intercambio</code></td>
+<td><code>intercambio.js</code></td>
+<td>Filtros de catálogo (<code>#catalogo</code>), vista de detalle (<code>#detalle</code>) y flujo de propuestas de intercambio (<code>#intercambios</code>).</td>
+</tr>
+<tr>
+<td><strong>Erick Huancas</strong></td>
+<td><code>feature/erick-venta</code></td>
+<td><code>venta.js</code></td>
+<td>Flujo de venta alternativa a GameStop (<code>#venta</code>), validación de tasaciones en soles (S/) y gestión de compras.</td>
+</tr>
+<tr>
+<td><strong>Johan Chara</strong></td>
+<td><code>feature/johan-cuentas-datos</code></td>
+<td><code>cuenta.js</code>, <code>persistencia.js</code>, <code>README.md</code></td>
+<td>Registro y autenticación con SHA-256 y sal (<code>#cuenta</code>), control de acceso, persistencia en <code>localStorage</code> y documentación.</td>
+</tr>
+</tbody>
+</table>
+
+---
 
 ## Estructura del proyecto
 
-| Archivo o carpeta | Función |
-| --- | --- |
-| `index.html` | Estructura principal, navegación y vistas (<section>) |
-| `styles.css` | Estilos globales, tarjetas, insignias, formularios y responsive |
-| `app.js` | Catálogo base, variables globales, router por hash y render inicial |
-| `registro.js` | Validación de publicación, listado de seguimiento y verificación física |
-| `intercambio.js` | Filtros de catálogo, vista detalle y flujo de intercambios P2P |
-| `venta.js` | Flujo de venta alternativa en soles (S/) y ciclo de compras |
-| `persistencia.js` | Validación de esquema y almacenamiento en localStorage por usuario |
-| `cuenta.js` | Creación de cuentas, login (SHA-256 + sal) y protección de rutas |
-| `README.md` | Documentación e instrucciones de ejecución y prueba |
-| `assets/` | Recursos gráficos y portadas de videojuegos (.png) |
+La aplicación está organizada en módulos JavaScript independientes, con una estructura central que integra las vistas, la navegación y la persistencia de datos.
+
+<table width="100%">
+<thead>
+<tr>
+<th width="25%">Archivo o carpeta</th>
+<th width="75%">Descripción y funcionalidad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>index.html</code></td>
+<td>Estructura principal de la aplicación, navegación y definición de las vistas mediante elementos <code>&lt;section&gt;</code>.</td>
+</tr>
+<tr>
+<td><code>styles.css</code></td>
+<td>Estilos globales, tarjetas, insignias, formularios y diseño responsivo.</td>
+</tr>
+<tr>
+<td><code>app.js</code></td>
+<td>Catálogo inicial, variables globales, enrutador basado en hash y renderizado inicial.</td>
+</tr>
+<tr>
+<td><code>registro.js</code></td>
+<td>Validación de publicaciones, seguimiento de solicitudes y proceso de verificación física.</td>
+</tr>
+<tr>
+<td><code>intercambio.js</code></td>
+<td>Filtros del catálogo, visualización de detalles y gestión de intercambios entre usuarios (P2P).</td>
+</tr>
+<tr>
+<td><code>venta.js</code></td>
+<td>Proceso de venta alternativa en soles (S/) y gestión del ciclo de compras.</td>
+</tr>
+<tr>
+<td><code>persistencia.js</code></td>
+<td>Validación del esquema de datos y almacenamiento persistente mediante <code>localStorage</code>, organizado por usuario.</td>
+</tr>
+<tr>
+<td><code>cuenta.js</code></td>
+<td>Creación de cuentas, autenticación mediante SHA-256 con sal y protección de rutas.</td>
+</tr>
+<tr>
+<td><code>README.md</code></td>
+<td>Documentación del proyecto, descripción de sus módulos e instrucciones de ejecución.</td>
+</tr>
+<tr>
+<td><code>assets/</code></td>
+<td>Recursos gráficos, imágenes y portadas de videojuegos en formato PNG.</td>
+</tr>
+</tbody>
+</table>
+
+---
+
+## Información complementaria
+
+| Elemento | Referencia |
+|---|---|
+| Repositorio oficial | [GameStopLatest en GitHub](https://github.com/sharkusser/GameStopLatest) |
+| Rama principal | `main` |
+| Prototipo de diseño | [Diseño en Figma](https://www.figma.com/design/tNAt7FeOJgzq9NzKdjFOsW/Sin-t%C3%ADtulo?node-id=0-1&t=5qLXTrd4thKTFovw-1) |
+| Aplicación desplegada | [GameStop en GitHub Pages](https://sharkusser.github.io/GameStopLatest/) |
+
+---
+
+**GameStop — Sistemas de Información**  
+Universidad Peruana Cayetano Heredia.
