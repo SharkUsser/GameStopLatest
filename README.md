@@ -1,6 +1,6 @@
 # GameStop - Plataforma Web de Intercambio, Venta y Compra
 
-Aplicación web desarrollada como una **Single Page Application (SPA)** utilizando HTML5, CSS3 y JavaScript puro (Vanilla JS), para el curso de **Sistemas de Información** de la Universidad Peruana Cayetano Heredia.
+Aplicación web desarrollada como una **Single Page Application (SPA)** utilizando HTML5, CSS3 y JavaScript puro (Vanilla JS), para el curso de Sistemas de Información de la Universidad Peruana Cayetano Heredia.
 
 El proyecto implementa el modelo propuesto (TO-BE) de GameStop, digitalizando los procesos de publicación, verificación técnica, intercambio y compraventa de videojuegos físicos.
 
@@ -35,7 +35,7 @@ Las siguientes capturas muestran la interfaz de GameStop y su funcionamiento en 
 
 ### 2.1. Página de inicio
 
-<table align="center" width="100%">
+<table width="100%" border="1" cellpadding="8" cellspacing="0">
 <tr>
 <td>
 <p align="center">
@@ -47,7 +47,7 @@ Las siguientes capturas muestran la interfaz de GameStop y su funcionamiento en 
 
 ### 2.2. Ejecución del servidor local
 
-<table align="center" width="100%">
+<table width="100%" border="1" cellpadding="8" cellspacing="0">
 <tr>
 <td>
 <p align="center">
@@ -59,7 +59,7 @@ Las siguientes capturas muestran la interfaz de GameStop y su funcionamiento en 
 
 ### 2.3. Catálogo de videojuegos
 
-<table align="center" width="100%">
+<table width="100%" border="1" cellpadding="8" cellspacing="0">
 <tr>
 <td>
 <p align="center">
@@ -165,7 +165,7 @@ Para detener el servidor, pulse `Ctrl + C` en la terminal.
 
 El desarrollo se organizó mediante una distribución modular de responsabilidades. Cada integrante trabajó en una rama independiente de GitHub para implementar funcionalidades específicas de la plataforma.
 
-<table width="100%">
+<table width="100%" border="1" cellpadding="8" cellspacing="0">
 <thead>
 <tr>
 <th width="15%">Integrante</th>
@@ -214,7 +214,7 @@ El desarrollo se organizó mediante una distribución modular de responsabilidad
 
 El proyecto está organizado en archivos y carpetas independientes que distribuyen las responsabilidades de interfaz, navegación, gestión de usuarios, intercambios, ventas y persistencia de información.
 
-<table width="100%">
+<table width="100%" border="1" cellpadding="8" cellspacing="0">
 <thead>
 <tr>
 <th width="25%">Archivo o carpeta</th>
